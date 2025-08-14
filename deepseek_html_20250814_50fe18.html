@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>量子银行.com - Premium Domain For Sale</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background: #de2910; /* Chinese red background */
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Gold star pattern overlay */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(255,215,0,0.1) 2px, transparent 3px),
+                radial-gradient(circle at 80% 80%, rgba(255,215,0,0.1) 2px, transparent 3px),
+                radial-gradient(circle at 50% 30%, rgba(255,215,0,0.1) 2px, transparent 3px);
+            background-size: 100px 100px;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        
+        .language-toggle {
+            position: absolute;
+            top: 20px;
+            right: 90px;
+            z-index: 10;
+        }
+        
+        .lang-btn {
+            background: rgba(0, 0, 0, 0.3);
+            border: 2px solid #ffde00;
+            color: #ffde00;
+            padding: 8px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover {
+            background: #ffde00;
+            color: #de2910;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+            text-align: center;
+        }
+        
+        .header {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 5rem;
+            font-weight: 800;
+            color: #ffde00; /* Chinese gold */
+            text-shadow: 0 0 15px rgba(255,222,0,0.5);
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .logo:hover {
+            transform: scale(1.03);
+            text-shadow: 0 0 25px rgba(255,222,0,0.7);
+        }
+        
+        .logo a {
+            color: inherit;
+            text-decoration: none;
+        }
+        
+        .tagline {
+            font-size: 1.5rem;
+            color: #ffde00;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        
+        .subtagline {
+            font-size: 1.2rem;
+            color: #fff;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 3rem 0;
+            justify-content: center;
+        }
+        
+        .domain-card {
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #ffde00;
+            border-radius: 15px;
+            padding: 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+        
+        .domain-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .domain-name {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255,255,255,0.5);
+        }
+        
+        .domain-name a {
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .domain-name a:hover {
+            color: #ffde00;
+            text-shadow: 0 0 20px rgba(255,222,0,0.7);
+        }
+        
+        .price-tag {
+            font-size: 2.5rem;
+            color: #ffde00;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .contact-info {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-info a {
+            color: #ffde00;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+        
+        .features {
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #ffde00;
+            border-radius: 15px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .features h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #ffde00;
+            text-align: center;
+        }
+        
+        .feature-list {
+            list-style: none;
+            text-align: left;
+        }
+        
+        .feature-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list i {
+            color: #ffde00;
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            min-width: 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ffde00;
+            color: #de2910;
+            padding: 1rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        .footer {
+            margin-top: auto;
+            padding: 2rem;
+            text-align: center;
+            color: #ffde00;
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            color: #ffde00;
+            border: 1px solid #ffde00;
+        }
+        
+        .stars {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            color: #ffde00;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 3.5rem;
+            }
+            
+            .domain-name {
+                font-size: 2.5rem;
+            }
+            
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .domain-card, .features {
+                max-width: 100%;
+            }
+            
+            .language-toggle {
+                top: 15px;
+                right: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="stars">
+        <i class="fas fa-star"></i>
+    </div>
+    
+    <div class="language-toggle">
+        <button class="lang-btn" id="langToggle">English</button>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo">量子银行.com</div>
+            <div class="tagline" id="tagline">高级金融域名出售</div>
+            <div class="subtagline" id="subtagline">通过这个精英域名，将您的量子银行事业置于中国金融革命的最前沿</div>
+        </div>
+        
+        <div class="content">
+            <div class="domain-card">
+                <div class="domain-name">
+                    <a href="https://www.afternic.com/forsale/%E9%87%8F%E5%AD%90%E9%93%B6%E8%A1%8C.com" target="_blank">量子银行.com</a>
+                </div>
+                <div class="price-tag">$495,000</div>
+                <div class="contact-info">
+                    <span id="contactLabel">联系:</span> <a href="mailto:contact@gemdomainz.com">contact@gemdomainz.com</a>
+                </div>
+                <p class="domain-description" id="domainDesc">
+                    为量子银行在中文世界确立权威数字身份。这个高级域名代表着金融未来的无与伦比的市场定位。
+                </p>
+                <a href="mailto:contact@gemdomainz.com" class="cta-button" id="inquiryBtn">立即咨询</a>
+            </div>
+            
+            <div class="features">
+                <h2 id="benefitsTitle">战略优势</h2>
+                <ul class="feature-list">
+                    <li>
+                        <i class="fas fa-globe-asia"></i>
+                        <span id="benefit1">在中国52万亿美元银行市场建立即时品牌权威</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-shield-alt"></i>
+                        <span id="benefit2">定位量子安全金融的最前沿</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-chart-line"></i>
+                        <span id="benefit3">为量子银行服务提供无与伦比的SEO价值</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-crown"></i>
+                        <span id="benefit4">在金融科技革命中定义类别的名称</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-lock"></i>
+                        <span id="benefit5">无替代品的防竞争数字资产</span>
+                    </li>
+                </ul>
+                <a href="https://www.afternic.com/forsale/%E9%87%8F%E5%AD%90%E9%93%B6%E8%A1%8C.com" class="cta-button" target="_blank" id="buyBtn">
+                    <i class="fas fa-shopping-cart"></i> 通过Afternic购买
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p id="footerText">© 2023 量子域名控股公司。保留所有权利。量子银行.com 为待售高级金融域名。</p>
+        <div class="badges">
+            <div class="badge" id="badge1">高级域名</div>
+            <div class="badge" id="badge2">IDN认证</div>
+            <div class="badge" id="badge3">已验证所有权</div>
+            <div class="badge" id="badge4">托管保护</div>
+        </div>
+    </div>
+
+    <script>
+        // Translation data
+        const translations = {
+            zh: {
+                tagline: "高级金融域名出售",
+                subtagline: "通过这个精英域名，将您的量子银行事业置于中国金融革命的最前沿",
+                contactLabel: "联系:",
+                domainDesc: "为量子银行在中文世界确立权威数字身份。这个高级域名代表着金融未来的无与伦比的市场定位。",
+                inquiryBtn: "立即咨询",
+                benefitsTitle: "战略优势",
+                benefit1: "在中国52万亿美元银行市场建立即时品牌权威",
+                benefit2: "定位量子安全金融的最前沿",
+                benefit3: "为量子银行服务提供无与伦比的SEO价值",
+                benefit4: "在金融科技革命中定义类别的名称",
+                benefit5: "无替代品的防竞争数字资产",
+                buyBtn: "通过Afternic购买",
+                footerText: "© 2023 量子域名控股公司。保留所有权利。量子银行.com 为待售高级金融域名。",
+                badge1: "高级域名",
+                badge2: "IDN认证",
+                badge3: "已验证所有权",
+                badge4: "托管保护",
+                toggleText: "English"
+            },
+            en: {
+                tagline: "Premium Financial Domain For Sale",
+                subtagline: "Position your quantum banking venture at the forefront of China's financial revolution",
+                contactLabel: "Contact:",
+                domainDesc: "Secure the definitive digital identity for quantum banking in the Chinese-speaking world. This premium domain represents unparalleled market positioning in the future of finance.",
+                inquiryBtn: "Inquire Now",
+                benefitsTitle: "Strategic Benefits",
+                benefit1: "Instant brand authority in China's $52T banking market",
+                benefit2: "Position at the forefront of quantum-secured finance",
+                benefit3: "Unmatched SEO value for quantum banking services",
+                benefit4: "Category-defining name in the fintech revolution",
+                benefit5: "Competitor-proof digital asset with zero alternatives",
+                buyBtn: "Purchase via Afternic",
+                footerText: "© 2023 Quantum Domain Holdings. All rights reserved. 量子银行.com is a premium financial domain for sale.",
+                badge1: "Premium Domain",
+                badge2: "IDN Certified",
+                badge3: "Verified Ownership",
+                badge4: "Escrow Protection",
+                toggleText: "中文"
+            }
+        };
+
+        // Default language
+        let currentLang = 'zh';
+        
+        // Function to apply translations
+        function applyTranslations(lang) {
+            document.getElementById('tagline').textContent = translations[lang].tagline;
+            document.getElementById('subtagline').textContent = translations[lang].subtagline;
+            document.getElementById('contactLabel').textContent = translations[lang].contactLabel;
+            document.getElementById('domainDesc').textContent = translations[lang].domainDesc;
+            document.getElementById('inquiryBtn').textContent = translations[lang].inquiryBtn;
+            document.getElementById('benefitsTitle').textContent = translations[lang].benefitsTitle;
+            document.getElementById('benefit1').textContent = translations[lang].benefit1;
+            document.getElementById('benefit2').textContent = translations[lang].benefit2;
+            document.getElementById('benefit3').textContent = translations[lang].benefit3;
+            document.getElementById('benefit4').textContent = translations[lang].benefit4;
+            document.getElementById('benefit5').textContent = translations[lang].benefit5;
+            document.getElementById('buyBtn').innerHTML = `<i class="fas fa-shopping-cart"></i> ${translations[lang].buyBtn}`;
+            document.getElementById('footerText').textContent = translations[lang].footerText;
+            document.getElementById('badge1').textContent = translations[lang].badge1;
+            document.getElementById('badge2').textContent = translations[lang].badge2;
+            document.getElementById('badge3').textContent = translations[lang].badge3;
+            document.getElementById('badge4').textContent = translations[lang].badge4;
+            document.getElementById('langToggle').textContent = translations[lang].toggleText;
+            
+            // Update page title
+            document.title = lang === 'zh' ? 
+                '量子银行.com - 高级域名出售' : 
+                '量子银行.com - Premium Domain For Sale';
+            
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+        }
+        
+        // Toggle language
+        document.getElementById('langToggle').addEventListener('click', function() {
+            currentLang = currentLang === 'zh' ? 'en' : 'zh';
+            applyTranslations(currentLang);
+        });
+        
+        // Apply animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const domainName = document.querySelector('.domain-name a');
+            
+            domainName.addEventListener('mouseover', function() {
+                this.style.textShadow = '0 0 25px rgba(255, 222, 0, 0.9)';
+            });
+            
+            domainName.addEventListener('mouseout', function() {
+                this.style.textShadow = '0 0 10px rgba(255, 255, 255, 0.5)';
+            });
+            
+            const priceTag = document.querySelector('.price-tag');
+            setInterval(() => {
+                priceTag.style.transform = 'scale(1.03)';
+                setTimeout(() => {
+                    priceTag.style.transform = 'scale(1)';
+                }, 500);
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
